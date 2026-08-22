@@ -24,7 +24,9 @@
 </div>
 <!-- ─────────────────────────── ABOUT ME ─────────────────────────── -->
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/> &nbsp;About Me
-```yaml
+About Me
+yaml
+
 Name: Akshita
 Role: AI/ML Engineer & Researcher
 Domains: AI | ML | Deep Learning | Cybersecurity | Cryptography
@@ -196,4 +198,4 @@ github-snake
 
 
 Random Dev Quote
-```
+
